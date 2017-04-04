@@ -1,11 +1,15 @@
 # Jaxon API
 
 ## UiPreset
-Handler for a single preset for manipulation.
+Handler for single `Preset` for manipulation.
 
 #### reset ( )  
 Usage: Reset `UiPreset` to standard `Template` given to Jaxon  
 Returns `undefined`: Nothing
+
+#### load ( /*Object*/ Preset )  
+Usage: Loads the given `Preset` into `UiPreset`  
+Returns `object`: Copy of `UiPreset`
 
 #### get ( )  
 Usage: Get `UiPreset`  
@@ -19,8 +23,8 @@ Returns `var`: The value of requested property of `UiPreset` or `undefined`.
 Usage: Set property of `UiPreset` with `propName` to `value`  
 Returns `var`: A copy of the set property value or `undefined`. 
 
-## presets
-Handler for array of presets
+## Presets
+Handler for `presets` array
 
 #### get ( ) 
 Usage: Get a copy of the `presets`  
