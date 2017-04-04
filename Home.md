@@ -11,6 +11,12 @@ Returns `undefined`: Nothing
 Usage: Loads the given `Preset` into `UiPreset`  
 Returns `object`: Copy of `UiPreset`
 
+#### save ( /*integer*/ positionIndex )  
+Usage: Saves `UiPreset` into `presets`  
+Optionally you can define it's position in the `presets` array.  
+Negative numbers are calculated from the back  
+Returns `array`: Copy of `presets`
+
 #### get ( )  
 Usage: Get `UiPreset`  
 Returns `object`: A copy of `UiPreset`
