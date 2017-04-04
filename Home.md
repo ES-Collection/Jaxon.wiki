@@ -1,4 +1,6 @@
-# UiPreset
+# Jaxon API
+
+## UiPreset
 Handler for a single preset for manipulation.
 
 #### reset ( )  
@@ -17,7 +19,7 @@ Returns `var`: The value of requested property of `UiPreset` or `undefined`.
 Usage: Set property of `UiPreset` with `propName` to `value`  
 Returns `var`: A copy of the set property value or `undefined`. 
 
-# presets
+## presets
 Handler for array of presets
 
 #### get ( ) 
