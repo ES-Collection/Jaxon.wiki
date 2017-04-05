@@ -1,5 +1,4 @@
-# Jaxon API
-
+# Jaxon
 
 ## Presets
 Handler for `presets` array
