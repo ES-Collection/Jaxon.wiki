@@ -19,13 +19,13 @@ Optionally you can define it's position in the `presets` array.
 Negative numbers are calculated from the back  
 Returns `array`: Copy of `presets`
 
-#### removePreset ( /*integer*/ positionIndex )  
+#### remove ( /*integer*/ positionIndex )  
 Usage: Removed `Preset` with index from `presets`  
 Optionally you can define it's position in the `presets` array.  
 Negative numbers are calculated from the back  
 Returns `array`: Copy of `presets`
 
-#### removePresetsWhere ( /*string*/ key, /*Anything*/ val )  
+#### removeWhere ( /*string*/ key, /*Anything*/ val )  
 Usage: Remove any `Preset` that contains `key` - `val` match  
 Returns `boolean`: Success
 
