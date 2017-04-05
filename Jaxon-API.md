@@ -1,6 +1,4 @@
-# Jaxon
-
-## Presets
+# Presets
 Handler for `presets` array
 
 #### get ( ) 
@@ -36,7 +34,7 @@ Usage: Saves `presets` to userData folder on disk
 Returns `undefined`: Nothing  
 
 
-## Preset
+# Preset
 A data controller for each `Preset`.
 
 #### get ( )  
@@ -48,7 +46,7 @@ Usage: Loads the given `Preset` into `this_Preset`
 Returns `object`: Copy of `this_Preset`
 
 
-## UiPreset
+# UiPreset
 Extends `Preset`  
 A special preset that is not part of `presets` for the user interface to manipulate  
 
