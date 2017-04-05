@@ -13,7 +13,7 @@ Returns `undefined`: Nothing
 Usage: Loads the given `presets` into `presets`  
 Returns `object`: Copy of `presets`
 
-#### addPreset ( /*Object*/ Preset, /*integer*/ positionIndex )  
+#### add ( /*Object*/ Preset, /*integer*/ positionIndex )  
 Usage: Saves `Preset` into `presets`  
 Optionally you can define it's position in the `presets` array.  
 Negative numbers are calculated from the back  
