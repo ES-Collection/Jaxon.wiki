@@ -44,13 +44,18 @@ A data controller for each `Preset`.
 Usage: Get `this_Preset`  
 Returns `object`: A copy of the `this_Preset`
 
-#### reset ( )  
-Usage: Reset `this_Preset` to last saved state  
-Returns `object`: `this_Preset`
-
 #### load ( /*object*/ Preset )  
 Usage: Loads the given `Preset` into `this_Preset`  
 Returns `object`: Copy of `this_Preset`
+
+
+## UiPreset
+A special preset for the user interface to manipulate  
+Extends `Preset`
+
+#### reset ( )  
+Usage: Reset `this_Preset` to last saved state  
+Returns `object`: `this_Preset`
 
 #### getProp ( /*string*/ propName )  
 Usage: Get a property from `UiPreset`  
@@ -59,4 +64,3 @@ Returns `var`: The value of requested property of `UiPreset` or `undefined`.
 #### setProp ( /*string*/ propName, /*anything*/ value )  
 Usage: Set property of `UiPreset` with `propName` to `value`  
 Returns `var`: A copy of the set property value or `undefined`
-
