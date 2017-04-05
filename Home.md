@@ -28,7 +28,7 @@ Optionally you can define it's position in the `presets` array.
 Negative numbers are calculated from the back  
 Returns `array`: Copy of `presets`
 
-#### removePresets ( /*string*/ key, /*Anything*/ val )  
+#### removePresetsWhere ( /*string*/ key, /*Anything*/ val )  
 Usage: Remove any `Preset` that contains `key` - `val` match  
 Returns `boolean`: Success
 
@@ -44,17 +44,17 @@ A data controller for each `Preset`.
 Usage: Get `this_Preset`  
 Returns `object`: A copy of the `this_Preset`
 
-#### load ( /*object*/ Preset )  
+#### updateTo ( /*object*/ Preset )  
 Usage: Loads the given `Preset` into `this_Preset`  
 Returns `object`: Copy of `this_Preset`
 
 
 ## UiPreset
-A special preset for the user interface to manipulate  
-Extends `Preset`
+Extends `Preset`  
+A special preset that is not part of `presets` for the user interface to manipulate  
 
 #### reset ( )  
-Usage: Reset `this_Preset` to last saved state  
+Usage: Reset `UiPreset` to `standardPreset`  
 Returns `object`: `this_Preset`
 
 #### getProp ( /*string*/ propName )  
