@@ -45,6 +45,14 @@ Returns `object`: A copy of the `this_Preset`
 Usage: Loads the given `Preset` into `this_Preset`  
 Returns `object`: Copy of `this_Preset`
 
+#### getProp ( /*string*/ propName )  
+Usage: Get a property from `this_Preset`  
+Returns `var`: The value of requested property of `this_Preset` or `undefined`. 
+
+#### setProp ( /*string*/ propName, /*anything*/ value )  
+Usage: Set property of `Preset` with `propName` to `value`  
+Returns `var`: A copy of the set property value or `undefined`
+
 
 # UiPreset
 Extends `Preset`  
@@ -54,10 +62,3 @@ A special preset that is not part of `presets` for the user interface to manipul
 Usage: Reset `UiPreset` to `standardPreset`  
 Returns `object`: `this_Preset`
 
-#### getProp ( /*string*/ propName )  
-Usage: Get a property from `UiPreset`  
-Returns `var`: The value of requested property of `UiPreset` or `undefined`. 
-
-#### setProp ( /*string*/ propName, /*anything*/ value )  
-Usage: Set property of `UiPreset` with `propName` to `value`  
-Returns `var`: A copy of the set property value or `undefined`
