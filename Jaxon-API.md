@@ -31,7 +31,11 @@ Returns `boolean`: Success
 
 #### saveToDisk ( )  
 Usage: Saves `presets` to userData folder on disk    
-Returns `undefined`: Nothing  
+Returns `boolean`: Success  
+
+#### loadFromDisk ( )  
+Usage: Loads `presets` from userData folder into `presets`    
+Returns `boolean`: Success  
 
 
 # Preset
