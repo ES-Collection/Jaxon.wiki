@@ -80,6 +80,10 @@ Optionally you can define it's position in the `presets` array.
 Negative numbers are calculated from the back  
 Returns `array`: Copy of `presets`
 
+#### overwriteIndex ( /*integer*/ positionIndex, /*object*/ this_Preset )  
+Usage: Overwrites `Preset` with index from `presets` with `this_Preset`  
+Returns `array`: Copy of `presets`
+
 #### removeWhere ( /*string*/ key, /*Anything*/ val )  
 Usage: Remove any `Preset` that contains `key` - `val` match  
 Returns `boolean`: Success
@@ -90,4 +94,8 @@ Returns `boolean`: Success
 
 #### loadFromDisk ( )  
 Usage: Loads `presets` from userData folder into `presets`    
+Returns `boolean`: Success  
+
+#### removeFromDisk ()
+Usage: Removes the presetsFile from userData folder    
 Returns `boolean`: Success  
