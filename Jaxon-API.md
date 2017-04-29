@@ -1,3 +1,12 @@
+# Widget
+An GUI widget (SUI `Group`) containing a dropdown loaded with presets, load/save button, and all functionality needed. This group can be loaded into a SUI `Window`, `Dialog`, `Group` or `Panel`.
+
+#### create ( SUI_Group )
+Usage: Creates a new Widget into given SUI group or panel  
+Example: `Jaxon.Widget.create( myWindow.presetGroup )`  
+Returns `object`: Reference to Widget  
+
+
 # Preset
 A data controller for each `Preset`.
 
@@ -100,11 +109,3 @@ Returns `boolean`: Success
 Usage: Removes the presetsFile from userData folder    
 Returns `boolean`: Success  
 
-
-# Widget
-An GUI widget (SUI `Group`) containing a dropdown loaded with presets, load/save button, and all functionality needed. This group can be loaded into a SUI `Window`, `Dialog`, `Group` or `Panel`.
-
-#### create ( SUI_Group )
-Usage: Creates a new Widget into given SUI group or panel
-Example: Jaxon.Widget.create( myWindow.presetGroup )
-Returns `object`: Reference to Widget
