@@ -62,7 +62,7 @@ Returns `object`: `Preset` or `false`
 
 #### getPropList ( /*string*/ key )  
 Usage: Get array of selected `key` value of all `presets`  
-Returns `array`: or `false`
+Returns `array`: Notifies user if key does not exist
 
 #### reset ( )  
 Usage: Reset `presets` to `standardPresets` given to Jaxon  
