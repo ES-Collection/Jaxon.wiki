@@ -104,7 +104,7 @@ Returns `boolean`: Success
 # Widget
 An GUI widget (SUI `Group`) containing a dropdown loaded with presets, load/save button, and all functionality needed. This group can be loaded into a SUI `Window`, `Dialog`, `Group` or `Panel`.
 
-#### loadInto( SUI_Group )
-Usage: Attach widget (dropdown and load/save button to ScriptUI group (or panel)
-Example: Jaxon.Widget.loadInto( myWindow.presetGroup )
-Returns `object`: Reference to GUI widget
+#### create ( SUI_Group )
+Usage: Creates a new Widget into given SUI group or panel
+Example: Jaxon.Widget.create( myWindow.presetGroup )
+Returns `object`: Reference to Widget
