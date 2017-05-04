@@ -1,4 +1,4 @@
-Create a new instance of ExtendScript Preset Manager to start it:
+Create a new instance of ExtendScript Preset Manager:
 
 `var Pm = new presetManager(presetsFileName, standardPresets, *TemplatePreset*);`
 
