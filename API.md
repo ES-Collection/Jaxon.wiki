@@ -13,10 +13,44 @@ _listKeyID_: The `key` or `id` to to use when filling the dropdown created by th
 
 _DataPort_: An object that references two SUI functions `{ getData: functionRef, renderData: functionRef }`:
 
-1. getData: function to get preset from SUI
-2. renderData: function that takes a preset as parameter and uses this to populates SUI
+1. `getData`: `function` to get preset from SUI
+2. `renderData`: `function` that takes a preset as parameter and uses this to populates SUI
 
 _options_: An object to set custom options including: `lockChar`, `newName`, `buttonTextSave`, `buttonTextClear`
+
+### get ( )
+Usage: Get `SUI_Preset`  
+Returns `object`: An unsaved `Preset` as presented in SUI.  
+
+### activateNew ( )
+Usage: Reset Presets Dropdown to `[New Preset]` without changing any SUI data  
+Returns `boolean`: `true`  
+Note: This command will save `Presets` to disk
+
+### saveUiPreset ( )  
+Usage: Save SUI data to `UiPreset`  
+Returns `boolean`: `true`  
+
+### savePreset ( /*object*/ options )  
+Usage: Save SUI data as `Preset` to `Presets` 
+Returns `boolean`: `true`  
+
+#### Parameters
+_Options_: An optional object to set options:
+
+1. `updateProps`: `Array` of property names to be updated before saving. (`[name:'New Name']`)  
+2. `position`: `Integer` The position to which to save the `Preset` in `Presets`  
+
+### overwritePreset ( /*String*/ key, /*Anything*/ val, /*Object*/ _options_)
+Usage: Overwrite `UiPreset` where `Key`:`val` matches in `Presets` 
+Returns `boolean`: `true`  
+Note: This function saves `Presets` to disk.
+
+#### Parameters
+_Options_: An optional object to set options:
+
+1. `position`: `Integer` The position/index to be overwritten in `Presets`
+
 
 # Preset
 A data controller for each `Preset`.
@@ -36,6 +70,10 @@ Returns `var`: The value of requested property of `this_Preset` or `undefined`.
 ### setProp ( /*string*/ propName, /*anything*/ value )  
 Usage: Set property of `Preset` with `propName` to `value`  
 Returns `var`: A copy of the set property value or `undefined`
+
+### reset ( )  
+Usage: Rebuild this `Widget` any unsaved SUI data will be lost.  
+Returns `object`: `Success`
 
 
 # UiPreset
