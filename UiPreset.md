@@ -1,6 +1,8 @@
 # UiPreset
-Extends `Preset`  
-A special preset that is not part of `presets` for the user interface to manipulate  
+
+Extends [[Preset]]
+
+A special `Preset` that is not part of the user `Presets` but rather a _session state_ for the user interface to manipulate.
 
 ### save ( )  
 Usage: Save `this_Preset` to `presets`  
