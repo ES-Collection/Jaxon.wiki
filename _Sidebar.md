@@ -1,5 +1,8 @@
 * [PresetManager API](Initialise)
-  * [[Preset]]
-  * [[UiPreset]]
   * [[Presets]]
+    * [[Preset]]
+  * [[UiPreset]]
   * [[Widget]]
+  * [[format( )]]
+  * [[getPresetsFilePath( )]]
+  * [[reset( )]]
