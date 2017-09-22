@@ -1,1 +1,67 @@
 # Presets
+Handler for `presets` array
+
+### get ( ) 
+Usage: Get a copy of the `presets`  
+Returns `array`: A copy of `presets`  
+
+### getByKey ( /*string*/ key, /*anything*/ val )  
+Usage: Get `preset` by `key` - `val` match  
+Returns `object`: `Preset` or `false`
+
+### getByIndex ( /*integer*/ position )  
+Usage: Get `preset` by index in `presets` array  
+Returns `object`: `Preset` or `false`
+
+### getPropList ( /*string*/ key )  
+Usage: Get array of selected `key` value of all `presets`  
+Returns `array`: Notifies user if key does not exist
+
+### reset ( )  
+Usage: Reset `presets` to `standardPresets`  
+Returns `undefined`: Nothing
+
+### load ( /*array*/ presets )  
+Usage: Loads the given `presets` into `presets`  
+Returns `object`: Copy of `presets`
+
+### add ( /*Object*/ Preset, /*Object*/ Options )  
+Usage: Save a `Preset` into `presets`  
+
+#### Parameters
+1. Preset: `Object` The `Preset` to be saved into `presets`.
+
+2. Options: `Object` An optional object to set options:  
+2.1 `position`: `Integer` The position/index in `Presets` (Negative numbers are calculated from the back)  
+2.2 `temporary`: `Boolean` Setting this to `True` tells ESPM to not save the preset to disk when `saveToDisk` is called.
+
+### addUnique ( /*Object*/ Preset, /*string*/ key, /*object*/ options )  
+Usage: Saves `Preset` into `presets` but removes any presets with given `key` `val` match first  
+Optionally you can define it's position in the `presets` array in `options.position`.  
+Returns `boolean`: success
+
+### remove ( /*integer*/ positionIndex )  
+Usage: Removed `Preset` with index from `presets`  
+Optionally you can define it's position in the `presets` array.  
+Negative numbers are calculated from the back  
+Returns `array`: Copy of `presets`
+
+### overwriteIndex ( /*integer*/ positionIndex, /*object*/ this_Preset )  
+Usage: Overwrites `Preset` with index from `presets` with `this_Preset`  
+Returns `array`: Copy of `presets`
+
+### removeWhere ( /*string*/ key, /*Anything*/ val )  
+Usage: Remove any `Preset` that contains `key` - `val` match  
+Returns `boolean`: Success
+
+### saveToDisk ( )  
+Usage: Saves `presets` to userData folder on disk    
+Returns `boolean`: Success  
+
+### loadFromDisk ( )  
+Usage: Loads `presets` from userData folder into `presets`    
+Returns `boolean`: Success  
+
+### removeFromDisk ()
+Usage: Removes the presetsFile from userData folder    
+Returns `boolean`: Success
