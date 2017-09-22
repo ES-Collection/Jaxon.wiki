@@ -1,4 +1,4 @@
-* [PresetManager API](Initialise)
+* [PresetManager](Initialise)
   * [[Presets]]
     * [[Preset]]
   * [[UiPreset]]
