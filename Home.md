@@ -1,11 +1,11 @@
 Welcome to the ExtendScript Preset Manager Wiki!
 
-## Assumptions
-### A `Preset` is an `Object`
-`Presets` are `Objects` collected in an `Array`
+## Rules and promises
 
-### All values in a `Preset` are defined
-Never set a `Preset` value to `undefined`. Use `null` instead.
+1. A `Preset` is always an `Object`  
 
-### We only use `JSON` supported data types
-JavaScript syntax defines several native data types that are not included in the JSON standard: `Map`, `Set`, `Date`, `Error`, `Regular Expression`, `Function`, `Promise`, and `undefined`. These JavaScript data types must be represented by some other data format.
+This manager works on the premise that `Presets` are `Objects` collected in an `Array`
+
+2. We only use `JSON` supported data types  
+
+In JSON, values must be one of the following data types: `String`, `Number`, `Object` (JSON object), `Array`, `Boolean`, `Null`.
