@@ -9,3 +9,5 @@ This manager works on the premise that `Presets` are `Objects` collected in an `
 2. We only use `JSON` supported data types  
 
 In JSON, values must be one of the following data types: `String`, `Number`, `Object` (JSON object), `Array`, `Boolean`, `Null`.
+
+[Get started](Initialise)
