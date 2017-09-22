@@ -121,11 +121,15 @@ Returns `undefined`: Nothing
 Usage: Loads the given `presets` into `presets`  
 Returns `object`: Copy of `presets`
 
-### add ( /*Object*/ Preset, /*integer*/ positionIndex )  
-Usage: Saves `Preset` into `presets`  
-Optionally you can define it's position in the `presets` array.  
-Negative numbers are calculated from the back  
-Returns `array`: Copy of `presets`
+### add ( /*Object*/ Preset, /*Object*/ Options )  
+Usage: Save a `Preset` into `presets`  
+
+#### Parameters
+1. Preset: `Object` The `Preset` to be saved into `presets`.
+
+2. Options: `Object` An optional object to set options:  
+2.1 `position`: `Integer` The position/index in `Presets` (Negative numbers are calculated from the back)  
+2.2 `temporary`: `Boolean` Setting this to `True` tells ESPM to not save the preset to disk when `saveToDisk` is called.
 
 ### addUnique ( /*Object*/ Preset, /*string*/ key, /*object*/ options )  
 Usage: Saves `Preset` into `presets` but removes any presets with given `key` `val` match first  
