@@ -1,5 +1,5 @@
 * PresetManager
   * [[Preset]]
-  * [[UI Preset]]
+  * [[UiPreset]]
   * [[Presets]]
   * [[Widget]]
