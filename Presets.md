@@ -2,7 +2,7 @@
 Handler for `presets` array
 
 ### get ( ) 
-Usage: Get a copy of the `presets`  
+Usage: Get copy of all `presets`  
 Returns `array`: A copy of `presets`  
 
 ### getByKey ( /*string*/ key, /*anything*/ val )  
@@ -12,6 +12,10 @@ Returns `object`: `Preset` or `false`
 ### getByIndex ( /*integer*/ position )  
 Usage: Get `preset` by index in `presets` array  
 Returns `object`: `Preset` or `false`
+
+### getTemplate ( )
+Usage: Get template `Preset` to populate
+Returns: `object`: A copy of `TemplatePreset`
 
 ### getPropList ( /*string*/ key )  
 Usage: Get array of selected `key` value of all `presets`  
