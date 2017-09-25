@@ -24,8 +24,11 @@ Returns `object`: An unsaved `Preset` as presented in SUI.
 
 ### activateNew ( )
 Usage: Reset Presets Dropdown to `[New Preset]` without changing any SUI data  
-Returns `boolean`: `true`  
-Note: This command will save `Presets` to disk
+Returns `boolean`: Success 
+
+### activateLastUsed ( )
+Usage: Reset Presets Dropdown to `[Last Used]` updating any SUI data  
+Returns `boolean`: Success 
 
 ### saveUiPreset ( )  
 Usage: Save SUI data to `UiPreset`  
