@@ -12,12 +12,7 @@ Returns `undefined`: Nothing
 Usage: Reset `UiPreset` to `standardPreset`  
 Returns `object`: `this_Preset`
 
-### loadIndex ( index, options )  
+### loadIndex ( index )  
 Usage: Loads `Preset` at `Presets[index]` into `UiPreset`
 Example: Pass on `selectedIndex` of your Presets dropdown created by `Presets.getPropList('name')`  
 Returns `boolean`: success
-
-#### Parameters
-_Options_: An optional object to set options:
-
-1. `soft`: `Boolean` if set to `true` this will load the preset in memory without updating the UI by calling the `dataPort` 
