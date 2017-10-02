@@ -30,6 +30,10 @@ Returns `boolean`: Success
 Usage: Reset Presets Dropdown to `[Last Used]` updating any SUI data  
 Returns `boolean`: Success 
 
+### loadIndex ( index )
+Usage: Load Presets[index] in UiPreset and update UI
+Returns `boolean`: Success 
+
 ### saveUiPreset ( )  
 Usage: Save SUI data to `UiPreset`  
 Returns `boolean`: `true`  
