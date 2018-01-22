@@ -22,6 +22,18 @@ _options_: An object to set custom options including: `lockChar`, `newName`, `bu
 Usage: Get `SUI_Preset`  
 Returns `object`: An unsaved `Preset` as presented in SUI.  
 
+### getLockChars ( )
+Usage: Get the text   
+Returns `array`: Opening and closing preset locking characters `["-","-"]`
+
+### getNewPresetName ( )
+Usage: Get name of "New Preset" as present in the drop-down (without locking characters)
+Returns `string`: Name of new preset `New Preset`
+
+### getLastUsedPresetName ( )
+Usage: Get name of preset that was last used, as present in the drop-down (without locking characters)
+Returns `string`: Name of last used preset `Last Used`
+
 ### activateNew ( )
 Usage: Reset Presets Dropdown to `[New Preset]` without changing any SUI data  
 Returns `boolean`: Success 
