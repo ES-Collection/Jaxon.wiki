@@ -9,4 +9,4 @@ It takes the following arguments:
 2. **standardPresets**: `Array`: Required, An array filled with `Preset` objects
 3.  **TemplatePreset**: `Object`: Optional, A template `Preset` object used as the default (If user wants to clear the fields). If not supplied TemplatePreset will be popped from `standardPresets`.
 
-Now you are ready to load, save and manipulate presets!
+After initialisation we are ready to load, save and manipulate presets.
